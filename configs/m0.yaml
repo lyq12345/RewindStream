@@ -1,0 +1,13 @@
+simulation:
+  duration_s: 30
+  chunk_duration_s: 1
+  chunk_bytes: 100000
+  bandwidth_budget_bytes: 900000
+  seed: 7
+  event_times_s: [8, 20]
+  event_radius_s: 1
+
+policy:
+  trigger_threshold: 0.8
+  rewind_chunks: 2
+  live_stride: 5
